@@ -9,7 +9,7 @@ Create black and white freehand sketches inside a ComfyUI node and output an RGB
 
 # Install
 ```
-cd custom_node
+cd custom_nodes
 git clone https://github.com/palealloy2999-prog/ComfyUI-SimpleScribbleCanvas
 ```
 

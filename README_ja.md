@@ -9,7 +9,7 @@ ComfyUIのノード内で黒・白の手描きラフを作り、RGBのIMAGEを�
 
 # Install
 ```
-cd custom_node
+cd custom_nodes
 git clone https://github.com/palealloy2999-prog/ComfyUI-SimpleScribbleCanvas
 ```
 
